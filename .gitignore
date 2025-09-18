@@ -1,0 +1,25 @@
+# IDE and OS specific
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Node modules
+/node_modules
+
+# Hardhat Build Artifacts
+/artifacts
+/cache
+/types
+/coverage
+
+# Hardhat Ignition
+/ignition
+
+# Environment variables
+.env
+
+# Generated files
+contract_address.txt
+Degree_CUHKSZ.pdf

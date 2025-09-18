@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduChain</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>EduChain - Student ID Verification</h1>
+        <div class="section">
+            <h2>Issue Certificate</h2>
+            <input type="text" id="studentAddress" placeholder="Student Address">
+            <input type="text" id="tokenId" placeholder="Token ID">
+            <input type="text" id="imageHash" placeholder="Image Hash">
+            <button id="issueButton">Issue</button>
+        </div>
+        <div class="section">
+            <h2>Verify Certificate</h2>
+            <input type="text" id="verifyTokenId" placeholder="Token ID">
+            <input type="text" id="verifyImageHash" placeholder="Image Hash">
+            <button id="verifyButton">Verify</button>
+            <p id="verificationResult"></p>
+        </div>
+        <div class="section">
+            <h2>Get Student</h2>
+            <input type="text" id="getTokenId" placeholder="Token ID">
+            <button id="getStudentButton">Get Student</button>
+            <p id="studentResult"></p>
+        </div>
+    </div>
+    <script src="https://cdn.ethers.io/lib/ethers-5.2.umd.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
